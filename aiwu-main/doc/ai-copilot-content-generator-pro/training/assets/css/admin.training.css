@@ -1,0 +1,22 @@
+.wbw-settings-fields.col-12 textarea {
+	max-width: 100%;
+}
+.waic-training-hidden {
+	display: none;
+}
+.waic-uploaded-name {
+	margin: 0 10px;
+}
+.waic-reset-preview {
+	border-radius: 50%;
+	width: 30px;
+	min-width: 30px;
+	height: 30px;
+	background-color: #ff5c35;
+	color: #2d3e50;
+	margin: 0;
+}
+.waic-reset-preview:hover, .waic-reset-preview:focus {
+	background-color: #d92b02;
+	color: #fff;
+}

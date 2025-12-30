@@ -1,0 +1,27 @@
+<?php 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+$props = $this->props;
+$task = $props['task'];
+$pcData = $props['pc_data'];
+$results = $pcData['results'];
+$fields = $props['fields'];
+$tplPath = $props['tpl_path'];
+?>
+<div class="waic-post-results" data-post="<?php echo esc_attr($pcData['id']); ?>" data-post-status="<?php echo esc_attr($pcData['status']); ?>" data-can-publish="<?php echo $pcData['can_publish'] ? 1 : 0; ?>" data-can-update="<?php echo $pcData['can_update'] ? 1 : 0; ?>">
+<?php 
+foreach ($results as $block => $data) { 
+	if ('image_alt' == $block && !isset($results['image'])) {
+		$field = 'image';
+	} else {
+		$field = strpos($block, 'custom') === 0 ? 'custom' : $block;
+	}
+	
+	if (isset($fields[$field])) {
+		$fileName = 'adminFieldResults' . waicStrFirstUp($field) . '.php';
+		include file_exists(stream_resolve_include_path($fileName)) ? $fileName : $tplPath . $fileName; 
+	} 
+}
+?>
+</div>

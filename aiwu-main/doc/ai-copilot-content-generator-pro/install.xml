@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<install>
+    <modules>
+		<mod code = "license" active = "1" type_id = "6"  label = "License" />
+		<mod code = "postscreatepro" active = "1" type_id = "6"  label = "PostsCreate Pro" />
+		<mod code = "postsrss" active = "1" type_id = "6"  label = "RSS-feed" />
+		<mod code = "postslinks" active = "1" type_id = "6"  label = "Crosslinking" />
+		<mod code = "productsfields" active = "1" type_id = "6"  label = "WooCommerce Products" />
+		<mod code = "training" active = "1" type_id = "6"  label = "AI Training" />
+    </modules>
+</install>
